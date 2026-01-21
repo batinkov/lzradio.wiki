@@ -22,14 +22,14 @@ Export creates a JSON file containing all your contacts and metadata.
 
 After exporting, a success notification shows:
 - Number of contacts exported
-- Date range of contacts
+- Contact dates (earliest to latest)
 - File size in KB
 
 ### When to Export
 
 Export your logbook regularly:
 - **Before major changes** - Creating backup before bulk edits
-- **Regular backups** - Weekly or monthly routine
+- **Regular backups** - Export weekly or monthly
 - **Device changes** - Moving to a new computer or browser
 - **Browser updates** - Before clearing browser data
 

@@ -20,9 +20,9 @@ LZ Radio supports English and Bulgarian.
 
 The interface updates immediately. Your language preference is saved in browser storage.
 
-## Setting Up Your Station
+## Setting Up Your Callsign
 
-Configure your station callsign for the LogBook feature.
+Enter your callsign for the LogBook.
 
 **To set your callsign:**
 1. Navigate to `LogBook`
@@ -30,7 +30,7 @@ Configure your station callsign for the LogBook feature.
 3. Enter your callsign in the `Station Callsign` field (e.g., LZ1ABC)
 4. Click `Save`
 
-Your station callsign appears in the LogBook header and can be used for future features like auto-filling QSO data.
+Your callsign appears in the LogBook header and can be used for future features like auto-filling QSO data.
 
 ## Navigation
 

@@ -14,7 +14,7 @@ Practice for Class 1 and Class 2 Bulgarian amateur radio license exams with two 
 
 ## Quick Start
 
-New to LZ Radio? Read the [Getting Started](Getting-Started) guide to set up your station and navigate the app.
+New to LZ Radio? Read the [Getting Started](Getting-Started) guide to set up your callsign and navigate the app.
 
 ## Documentation
 

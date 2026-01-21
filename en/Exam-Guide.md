@@ -1,6 +1,6 @@
 # Exam Preparation Guide
 
-Prepare for Bulgarian amateur radio license exams with LZ Radio.
+Prepare for Bulgarian amateur radio exams with LZ Radio.
 
 ## About Bulgarian Ham Radio Exams
 
