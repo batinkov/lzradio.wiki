@@ -16,8 +16,9 @@ This file contains instructions for AI assistants working on the LZ Radio user d
 - Get to the point quickly
 
 ### 2. Language Management
-- **All files must have language suffix**: `-EN.md` or `-BG.md`
-- Example: `Home-EN.md`, `Home-BG.md`
+- **All files must have language prefix**: `en-` or `bg-`
+- Files are organized in language subdirectories: `en/` and `bg/`
+- Example: `en/en-Home.md`, `bg/bg-Home.md`
 - **Always maintain both language versions**
 - When updating EN version, update BG version immediately
 - Never leave one language outdated
@@ -101,11 +102,14 @@ This feature is currently in testing.
 ## Links
 
 ### Internal Links (Wiki Pages)
-Always specify language in link target:
+Use the page name with language prefix (no path, no extension):
 ```markdown
-English page: See [LogBook Guide](LogBook-Guide-EN)
-Bulgarian page: See [Ръководство за дневник](LogBook-Guide-BG)
+English page: See [LogBook Guide](en-LogBook-Guide)
+Bulgarian page: See [Ръководство за дневник](bg-LogBook-Guide)
+Cross-language: [🇧🇬 Български](bg-Home)
 ```
+
+**Important:** GitHub Wiki requires links to use just the page name, not the file path. See "GitHub Wiki Constraints" section below.
 
 ### External Links
 Only link to authoritative sources:
@@ -118,6 +122,31 @@ Only link to authoritative sources:
 [Bulgarian CRC](https://crc.bg)
 [Report an issue](https://github.com/batinkov/lzradio/issues)
 ```
+
+## GitHub Wiki Constraints
+
+GitHub Wiki has specific behaviors that affect how we structure documentation:
+
+### Page Name Uniqueness
+- **Page names must be unique across ALL directories**
+- GitHub Wiki identifies pages by name only, ignoring the directory path
+- This is why we use `en-Home.md` and `bg-Home.md` instead of just `Home.md` in each directory
+
+### Link Format
+- **Links must use just the page name** (no directory path, no file extension)
+- ✅ Correct: `[Home](en-Home)`
+- ❌ Wrong: `[Home](en/Home)` - this will redirect to raw file content
+- ❌ Wrong: `[Home](en/en-Home.md)` - this will also fail
+
+### Directory Structure Benefits
+Despite the naming constraints, organizing files in `en/` and `bg/` subdirectories provides:
+- Per-directory `_Sidebar.md` files (inherited if not present in child folders)
+- Clear separation of language content for maintenance
+- Easier navigation when working with the repository locally
+
+### References
+- [GitHub Wiki subdirectory discussion](https://github.com/orgs/community/discussions/14020)
+- [GitHub Wiki subfolders behavior](https://github.com/tajmone/github-tests/wiki/subfolders)
 
 ## Images (Future)
 
@@ -157,16 +186,20 @@ Before committing documentation changes:
 
 ## File Naming Convention
 
-| Content | English | Bulgarian |
+Files are organized in language subdirectories with language-prefixed names:
+
+| Content | English (in `en/`) | Bulgarian (in `bg/`) |
 |---------|---------|-----------|
-| Home page | `Home-EN.md` | `Home-BG.md` |
-| Getting Started | `Getting-Started-EN.md` | `Getting-Started-BG.md` |
-| LogBook Guide | `LogBook-Guide-EN.md` | `LogBook-Guide-BG.md` |
-| Import/Export | `LogBook-ImportExport-EN.md` | `LogBook-ImportExport-BG.md` |
-| Exam Guide | `Exam-Guide-EN.md` | `Exam-Guide-BG.md` |
-| Keyboard Shortcuts | `Keyboard-Shortcuts-EN.md` | `Keyboard-Shortcuts-BG.md` |
-| FAQ | `FAQ-EN.md` | `FAQ-BG.md` |
-| Sidebar | `_Sidebar-EN.md` | `_Sidebar-BG.md` |
+| Home page | `en-Home.md` | `bg-Home.md` |
+| Getting Started | `en-Getting-Started.md` | `bg-Getting-Started.md` |
+| LogBook Guide | `en-LogBook-Guide.md` | `bg-LogBook-Guide.md` |
+| Import/Export | `en-LogBook-ImportExport.md` | `bg-LogBook-ImportExport.md` |
+| Exam Guide | `en-Exam-Guide.md` | `bg-Exam-Guide.md` |
+| Keyboard Shortcuts | `en-Keyboard-Shortcuts.md` | `bg-Keyboard-Shortcuts.md` |
+| FAQ | `en-FAQ.md` | `bg-FAQ.md` |
+| Sidebar | `_Sidebar.md` | `_Sidebar.md` |
+
+**Note:** The `_Sidebar.md` files don't need language prefixes as they are special files that GitHub Wiki uses for navigation within each directory.
 
 ## Translation Guidelines
 
