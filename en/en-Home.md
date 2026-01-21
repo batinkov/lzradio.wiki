@@ -14,23 +14,23 @@ Practice for Class 1 and Class 2 Bulgarian amateur radio license exams with two 
 
 ## Quick Start
 
-New to LZ Radio? Read the [Getting Started](Getting-Started) guide to set up your callsign and navigate the app.
+New to LZ Radio? Read the [Getting Started](en-Getting-Started) guide to set up your callsign and navigate the app.
 
 ## Documentation
 
 **Getting Started**
-- [Getting Started](Getting-Started) - First steps with LZ Radio
+- [Getting Started](en-Getting-Started) - First steps with LZ Radio
 
 **LogBook**
-- [LogBook Guide](LogBook-Guide) - Track your QSOs
-- [Import & Export](LogBook-ImportExport) - Backup and restore your log
+- [LogBook Guide](en-LogBook-Guide) - Track your QSOs
+- [Import & Export](en-LogBook-ImportExport) - Backup and restore your log
 
 **Exam Preparation**
-- [Exam Guide](Exam-Guide) - Prepare for license exams
+- [Exam Guide](en-Exam-Guide) - Prepare for license exams
 
 **Reference**
-- [Keyboard Shortcuts](Keyboard-Shortcuts) - Quick navigation
-- [FAQ](FAQ) - Common questions
+- [Keyboard Shortcuts](en-Keyboard-Shortcuts) - Quick navigation
+- [FAQ](en-FAQ) - Common questions
 
 ## About
 

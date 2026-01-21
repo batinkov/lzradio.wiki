@@ -52,13 +52,13 @@ Click `?` in the top-right corner to access:
 ## What's Next?
 
 **Start logging contacts:**
-Read the [LogBook Guide](LogBook-Guide) to learn how to add, edit, and manage your QSOs.
+Read the [LogBook Guide](en-LogBook-Guide) to learn how to add, edit, and manage your QSOs.
 
 **Prepare for your exam:**
-Read the [Exam Guide](Exam-Guide) to start practicing for Class 1 or Class 2 licenses.
+Read the [Exam Guide](en-Exam-Guide) to start practicing for Class 1 or Class 2 licenses.
 
 **Learn keyboard shortcuts:**
-See [Keyboard Shortcuts](Keyboard-Shortcuts) for faster navigation during exams.
+See [Keyboard Shortcuts](en-Keyboard-Shortcuts) for faster navigation during exams.
 
 ---
 📝 Updated: 2025-01-21

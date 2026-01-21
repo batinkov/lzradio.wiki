@@ -1,20 +1,20 @@
 ### LZ Radio Документация
 
 **Първи стъпки**
-* [Начало](Home)
-* [Първи стъпки](Getting-Started)
+* [Начало](bg-Home)
+* [Първи стъпки](bg-Getting-Started)
 
 **Дневник**
-* [Ръководство за дневник](LogBook-Guide)
-* [Импорт и експорт](LogBook-ImportExport)
+* [Ръководство за дневник](bg-LogBook-Guide)
+* [Импорт и експорт](bg-LogBook-ImportExport)
 
 **Подготовка за изпит**
-* [Ръководство за изпит](Exam-Guide)
+* [Ръководство за изпит](bg-Exam-Guide)
 
 **Справка**
-* [Клавишни комбинации](Keyboard-Shortcuts)
-* [ЧЗВ](FAQ)
+* [Клавишни комбинации](bg-Keyboard-Shortcuts)
+* [ЧЗВ](bg-FAQ)
 
 ---
 
-[🇬🇧 English](../en/Home) | [Посетете lzradio.eu](https://lzradio.eu)
+[🇬🇧 English](en-Home) | [Посетете lzradio.eu](https://lzradio.eu)

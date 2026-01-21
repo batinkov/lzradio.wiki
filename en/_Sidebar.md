@@ -1,20 +1,20 @@
 ### LZ Radio Documentation
 
 **Getting Started**
-* [Home](Home)
-* [Getting Started](Getting-Started)
+* [Home](en-Home)
+* [Getting Started](en-Getting-Started)
 
 **LogBook**
-* [LogBook Guide](LogBook-Guide)
-* [Import & Export](LogBook-ImportExport)
+* [LogBook Guide](en-LogBook-Guide)
+* [Import & Export](en-LogBook-ImportExport)
 
 **Exam Preparation**
-* [Exam Guide](Exam-Guide)
+* [Exam Guide](en-Exam-Guide)
 
 **Reference**
-* [Keyboard Shortcuts](Keyboard-Shortcuts)
-* [FAQ](FAQ)
+* [Keyboard Shortcuts](en-Keyboard-Shortcuts)
+* [FAQ](en-FAQ)
 
 ---
 
-[🇧🇬 Български](../bg/Home) | [Visit lzradio.eu](https://lzradio.eu)
+[🇧🇬 Български](bg-Home) | [Visit lzradio.eu](https://lzradio.eu)

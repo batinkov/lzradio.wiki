@@ -2,8 +2,8 @@
 
 **Choose Language / Изберете език**
 
-* 🇬🇧 [English Documentation](en/Home)
-* 🇧🇬 [Българска документация](bg/Home)
+* 🇬🇧 [English Documentation](en-Home)
+* 🇧🇬 [Българска документация](bg-Home)
 
 ---
 

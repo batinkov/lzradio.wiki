@@ -27,7 +27,7 @@ Partially. Once you load the app, you can use it without internet as long as you
 
 ### What if I clear my browser data?
 
-Clearing browser data will delete your logbook and settings. Always export your logbook regularly as a backup (see [Import & Export](LogBook-ImportExport)).
+Clearing browser data will delete your logbook and settings. Always export your logbook regularly as a backup (see [Import & Export](en-LogBook-ImportExport)).
 
 ## LogBook
 
@@ -39,7 +39,7 @@ Export your contacts to a JSON file:
 3. Select `Export`
 4. Save the JSON file to your computer
 
-See the [Import & Export guide](LogBook-ImportExport) for details.
+See the [Import & Export guide](en-LogBook-ImportExport) for details.
 
 ### Can I import logs from other software?
 

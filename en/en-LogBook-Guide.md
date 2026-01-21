@@ -106,7 +106,7 @@ Access settings from the top-right menu.
 
 ## Export and Import
 
-See the [Import & Export guide](LogBook-ImportExport) for detailed information about backing up and restoring your logbook.
+See the [Import & Export guide](en-LogBook-ImportExport) for detailed information about backing up and restoring your logbook.
 
 ## Available Modes
 
