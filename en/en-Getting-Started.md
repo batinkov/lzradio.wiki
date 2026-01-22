@@ -46,6 +46,7 @@ The top navigation bar provides access to all features:
 ### Help Menu
 
 Click `?` in the top-right corner to access:
+- **Documentation** - Opens this user guide
 - **Features** - Overview of app capabilities with keyboard shortcuts
 - **About** - Version info, maintainer details, feedback links
 
