@@ -33,7 +33,7 @@
   - Раздел 2 (Кодове и процедури): 53 въпроса
   - Раздел 3 (Нормативна уредба): 73 въпроса
 
-**Забележка:** Ако намерите несъответствия между въпросите в LZ Radio и официалните материали на КРС, моля докладвайте ги в [GitHub Issues](https://github.com/batinkov/lzradio/issues).
+**Забележка:** Ако намерите несъответствия между въпросите в LZ Radio и [официалните материали на КРС](https://crc.bg/bg/rubriki/143/testove-za-provejdane-na-izpiti-za-pravosposobnost-na-radiolubiteli), моля докладвайте ги в [GitHub Issues](https://github.com/batinkov/lzradio/issues).
 
 ## Достъп до секцията за изпити
 
