@@ -18,6 +18,23 @@ Class 1 provides full amateur radio privileges including all bands and modes. Th
 
 Class 2 provides limited privileges with frequency restrictions. The exam covers basic operating knowledge and regulations.
 
+## Question Bank Information
+
+The LZ Radio question banks are maintained in sync with the official Bulgarian amateur radio exam materials published by the Communications Regulation Commission (CRC).
+
+**Current Question Bank:**
+- **Last Updated:** August 11, 2025 (Syllabus: 11.08.2025)
+- **Class 1:** 374 questions total
+  - Section 1 (Electrical & Radio Engineering): 226 questions
+  - Section 2 (Codes & Procedures): 92 questions
+  - Section 3 (Regulatory Framework): 56 questions
+- **Class 2:** 237 questions total
+  - Section 1 (Electrical & Radio Engineering): 111 questions
+  - Section 2 (Codes & Procedures): 53 questions
+  - Section 3 (Regulatory Framework): 73 questions
+
+**Note:** If you find any inconsistencies between LZ Radio questions and the official CRC materials, please report them on [GitHub Issues](https://github.com/batinkov/lzradio/issues).
+
 ## Getting to the Exam Section
 
 **To access exam preparation:**
