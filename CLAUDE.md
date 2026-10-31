@@ -195,6 +195,7 @@ Files are organized in language subdirectories with language-prefixed names:
 | LogBook Guide | `en-LogBook-Guide.md` | `bg-LogBook-Guide.md` |
 | Import/Export | `en-LogBook-ImportExport.md` | `bg-LogBook-ImportExport.md` |
 | Exam Guide | `en-Exam-Guide.md` | `bg-Exam-Guide.md` |
+| Radio Codes | `en-Radio-Codes.md` | `bg-Radio-Codes.md` |
 | Keyboard Shortcuts | `en-Keyboard-Shortcuts.md` | `bg-Keyboard-Shortcuts.md` |
 | FAQ | `en-FAQ.md` | `bg-FAQ.md` |
 | Sidebar | `_Sidebar.md` | `_Sidebar.md` |

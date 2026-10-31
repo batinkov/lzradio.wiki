@@ -1,6 +1,6 @@
 # Radio Codes ⚠️ Alpha
 
-A quick reference of the codes used on the air: Q-codes, abbreviations, prosigns, number codes and RST signal reports. It works offline, in English and Bulgarian.
+A quick reference of the codes used on the air: Q-codes, abbreviations, prosigns, number codes and RST signal reports, in English and Bulgarian.
 
 **Note:** Codes and meanings are still being reviewed. If you spot a mistake, please report it on [GitHub Issues](https://github.com/batinkov/lzradio/issues).
 
@@ -62,4 +62,4 @@ Each code has a badge showing where it comes from:
 | `See RST signal reports` | Clear the search and jump to RST |
 
 ---
-📝 Updated: 2026-10-29
+📝 Updated: 2026-10-31
