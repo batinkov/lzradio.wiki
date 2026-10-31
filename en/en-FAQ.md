@@ -36,7 +36,7 @@ Clearing browser data will delete your logbook and settings. Always export your 
 Export your contacts to a JSON file:
 1. Go to `LogBook`
 2. Click the `⋮` menu button
-3. Select `Export`
+3. Select `📤 Export Data`
 4. Save the JSON file to your computer
 
 See the [Import & Export guide](en-LogBook-ImportExport) for details.
@@ -54,7 +54,7 @@ Your data is stored locally in your browser using IndexedDB. It's as safe as you
 
 ### Can I edit or delete contacts?
 
-Yes. Click on any contact row in the LogBook to see `Edit` and `Delete` options in the dropdown menu.
+Yes. Click the `⋮` menu button in the Actions column of a contact, then select `✏️ Edit` or `🗑️ Delete`.
 
 ## Exam Preparation
 

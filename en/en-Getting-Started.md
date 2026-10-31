@@ -40,11 +40,11 @@ Enter your callsign for the LogBook.
 
 **To set your callsign:**
 1. Navigate to `LogBook`
-2. Click the settings icon (⚙️) in the page header
+2. Click your callsign in the header (shows "(not set)" if not configured), or select `⚙️ LogBook Settings` from the `⋮` menu
 3. Enter your callsign in the `Station Callsign` field (e.g., LZ1ABC)
 4. Click `Save`
 
-Your callsign appears in the LogBook header and can be used for future features like auto-filling QSO data.
+Your callsign appears in the LogBook header and is included in export files.
 
 ## Navigation
 
@@ -53,7 +53,7 @@ Your callsign appears in the LogBook header and can be used for future features 
 The top navigation bar provides access to all features:
 - **LZ Radio** (logo) - Return to home page
 - **LogBook** - Access your contact log
-- **Exam** - Open exam preparation
+- **Exam Prep** - Open exam preparation
 - **Radio Codes** - Look up on-air codes
 - **Language toggle** - Switch between EN/BG
 - **Theme toggle** (`🌙`/`☀️`) - Switch between light and dark

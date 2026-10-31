@@ -10,7 +10,7 @@ Track your QSOs with a digital logbook that stores data locally in your browser.
 **📚 Exam Preparation**
 Practice for Class 1 and Class 2 Bulgarian amateur radio license exams with two modes:
 - Practice mode with section selection
-- Timed simulated exams (60 questions, 60 minutes)
+- Timed simulated exams (60 questions, 40 minutes)
 
 **📡 Radio Codes** ⚠️ Alpha
 Look up Q-codes, abbreviations, prosigns, number codes and RST signal reports by code or by meaning, in English and Bulgarian.
