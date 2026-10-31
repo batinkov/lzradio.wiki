@@ -33,6 +33,15 @@ Available in both Preparation Mode and Simulated Exam Mode.
 | `Ctrl+F` (Windows/Linux)<br>`Cmd+F` (Mac) | Focus search field |
 | `Esc` | Clear search (when search field is focused) |
 
+## Radio Codes
+
+### Search
+
+| Key | Action |
+|-----|--------|
+| `/` | Focus search field |
+| `Esc` | Clear search (when search field is focused) |
+
 ## Modals
 
 Works across all modals in the application.

@@ -1,6 +1,8 @@
-# LogBook Guide
+# LogBook Guide ⚠️ Beta
 
 The LogBook feature helps you track your amateur radio contacts (QSOs).
+
+**Note:** LogBook is in beta. Export your data regularly and report any problems on [GitHub Issues](https://github.com/batinkov/lzradio/issues).
 
 ## Overview
 

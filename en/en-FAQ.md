@@ -6,7 +6,7 @@ Common questions about LZ Radio.
 
 ### What is LZ Radio?
 
-LZ Radio is a web-based amateur radio tool for ham radio operators worldwide. It provides a digital logbook for tracking contacts and exam preparation specifically for Bulgarian Class 1 and Class 2 licenses.
+LZ Radio is a web-based amateur radio tool for ham radio operators worldwide. It provides a digital logbook for tracking contacts, exam preparation specifically for Bulgarian Class 1 and Class 2 licenses, and a radio codes reference.
 
 ### Is it free?
 
@@ -16,7 +16,7 @@ Yes. LZ Radio is free and open-source software. The source code is available at 
 
 All data is stored locally in your browser:
 - **LogBook contacts**: IndexedDB (persistent local database)
-- **Language preference**: LocalStorage
+- **Language and theme preferences**: LocalStorage
 - **Exam answers**: In-memory only (not saved)
 
 Your data never leaves your browser and is never sent to any server.
@@ -78,6 +78,12 @@ No. Exam results are not currently saved. This feature is planned for a future r
 
 - **Preparation Mode**: Study at your own pace, get immediate feedback, choose specific categories
 - **Simulated Exam**: Timed exam (40 minutes), no feedback until submission, all sections, pass/fail scoring
+
+## Radio Codes
+
+### Why can't I find a code by its English meaning on the Bulgarian page?
+
+Meanings are searched in the current language only. Switch the language, or search for the code itself, which works in both languages. See the [Radio Codes guide](en-Radio-Codes).
 
 ## Technical
 
