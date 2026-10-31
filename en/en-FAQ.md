@@ -115,4 +115,4 @@ Yes! LZ Radio is open-source. Visit the repository at [github.com/batinkov/lzrad
 LZ Radio is maintained by LZ3DY. Contact via GitHub issues or the links in the About section.
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

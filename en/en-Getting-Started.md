@@ -81,4 +81,4 @@ Read the [Radio Codes](en-Radio-Codes) guide to find codes by name or by meaning
 See [Keyboard Shortcuts](en-Keyboard-Shortcuts) for faster navigation during exams.
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

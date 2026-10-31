@@ -45,4 +45,4 @@ LZ Radio is an open-source project available at [lzradio.eu](https://lzradio.eu)
 Report bugs or request features on [GitHub](https://github.com/batinkov/lzradio/issues).
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

@@ -130,4 +130,4 @@ The mode dropdown includes common amateur radio modes:
 - Data is stored locally - clearing browser data will delete your logbook
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

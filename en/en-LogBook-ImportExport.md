@@ -150,4 +150,4 @@ If you had no callsign set and the import file contains one, LZ Radio automatica
 - Importing never deletes existing contacts
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

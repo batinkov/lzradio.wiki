@@ -51,4 +51,4 @@ Works across all modals in the application.
 | `Esc` | Close open modal |
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31

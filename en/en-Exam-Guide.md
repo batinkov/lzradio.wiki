@@ -227,4 +227,4 @@ The question navigator provides quick access to any question in both modes.
 - Take multiple exams until you consistently pass
 
 ---
-📝 Updated: 2025-01-21
+📝 Updated: 2026-10-31
