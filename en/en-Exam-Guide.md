@@ -33,7 +33,21 @@ The LZ Radio question banks are maintained in sync with the official Bulgarian a
   - Section 2 (Codes & Procedures): 53 questions
   - Section 3 (Regulatory Framework): 73 questions
 
-**Note:** If you find any inconsistencies between LZ Radio questions and the official CRC materials, please report them on [GitHub Issues](https://github.com/batinkov/lzradio/issues).
+### How the questions are produced
+
+The questions are taken from the [official CRC PDFs](https://crc.bg/bg/rubriki/143/testove-za-provejdane-na-izpiti-za-pravosposobnost-na-radiolubiteli). The PDFs, the update check and the validation tools are public in the [lzradio_extractor](https://github.com/batinkov/lzradio_extractor) repository.
+
+1. A nightly check detects when the CRC publishes new PDFs.
+2. The questions are extracted from the PDFs with an AI model.
+3. Each extracted file is validated automatically and checked by a person before it reaches LZ Radio.
+
+**Note:** We update LZ Radio as soon as we can after the CRC publishes new PDFs. The CRC sometimes corrects its PDFs without changing the date on them, so the app may briefly differ from the newest PDF.
+
+### Reporting a question error
+
+If a question in LZ Radio doesn't match the official PDF, please [report it](https://github.com/batinkov/lzradio/issues/new?template=question_error.md) with the class, section and question number. You can also use `About` → `🐛 Report Bug` in the app.
+
+**Note:** Reporting requires a free GitHub account.
 
 ## Getting to the Exam Section
 
@@ -227,4 +241,4 @@ The question navigator provides quick access to any question in both modes.
 - Take multiple exams until you consistently pass
 
 ---
-📝 Updated: 2026-10-31
+📝 Updated: 2026-11-23

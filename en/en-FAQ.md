@@ -60,7 +60,7 @@ Yes. Click the `⋮` menu button in the Actions column of a contact, then select
 
 ### Are these the official exam questions?
 
-The questions are maintained in sync with the official Bulgarian amateur radio exam question banks published by the Communications Regulation Commission (CRC). If you find any inconsistencies between LZ Radio questions and the official CRC materials, please report them immediately on [GitHub Issues](https://github.com/batinkov/lzradio/issues).
+Yes. The questions are taken from the official PDFs published by the Communications Regulation Commission (CRC) and checked before they reach LZ Radio. See [How the questions are produced](en-Exam-Guide#how-the-questions-are-produced) for details, and [Reporting a question error](en-Exam-Guide#reporting-a-question-error) if a question doesn't match the PDF.
 
 ### How many questions do I need to pass?
 
@@ -115,4 +115,4 @@ Yes! LZ Radio is open-source. Visit the repository at [github.com/batinkov/lzrad
 LZ Radio is maintained by LZ3DY. Contact via GitHub issues or the links in the About section.
 
 ---
-📝 Updated: 2026-10-31
+📝 Updated: 2026-11-23
